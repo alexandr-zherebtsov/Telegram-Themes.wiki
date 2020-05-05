@@ -1,5 +1,0 @@
-# Telegram-Themes wiki
-
-Each theme has two folders: **Android** and **TDesktop**. In the **Android** folder there is screenshot and a **theme file for android**, which can be installed on your android Telegram application or imported into Online Theme Editor. In the **TDesktop** folder there is screenshot, **file of palette colors** (editing-theme.tdesktop-palette), that can be viewed in any code editor (this file cannot be imported into Online Theme Editor) and a **theme file for TDesktop** (awesome.tdesktop-theme), which can be installed on your Telegram desktop application or imported into Online Theme Editor.
-
-**Quick theme installation.** You need to follow the link ```(https://t.me/addtheme/UNIQUELINKOFTHEME)``` in the telegram application, after which you can install the theme on your device.
